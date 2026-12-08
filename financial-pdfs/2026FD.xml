@@ -277,6 +277,17 @@
   </Member>
   <Member>
     <Prefix />
+    <Last>Allred</Last>
+    <First>Colin</First>
+    <Suffix />
+    <FilingType>C</FilingType>
+    <StateDst>TX33</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/4/2026</FilingDate>
+    <DocID>10084284</DocID>
+  </Member>
+  <Member>
+    <Prefix />
     <Last>Alponte</Last>
     <First>Monica Maria</First>
     <Suffix />
@@ -4555,6 +4566,17 @@
     <DocID>30026933</DocID>
   </Member>
   <Member>
+    <Prefix />
+    <Last>Decillis</Last>
+    <First>Michael</First>
+    <Suffix />
+    <FilingType>C</FilingType>
+    <StateDst>NY11</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/4/2026</FilingDate>
+    <DocID>10078073</DocID>
+  </Member>
+  <Member>
     <Prefix>Ms.</Prefix>
     <Last>Decio</Last>
     <First>Jamee</First>
@@ -5378,6 +5400,17 @@
     <Year>2026</Year>
     <FilingDate>11/11/2026</FilingDate>
     <DocID>20035826</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Doggett</Last>
+    <First>Lloyd</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>TX37</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/4/2026</FilingDate>
+    <DocID>20037960</DocID>
   </Member>
   <Member>
     <Prefix>Mr.</Prefix>
@@ -10757,6 +10790,17 @@
     <Year>2026</Year>
     <FilingDate>11/4/2026</FilingDate>
     <DocID>20035765</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Kelly</Last>
+    <First>Mike</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>PA16</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/4/2026</FilingDate>
+    <DocID>20037961</DocID>
   </Member>
   <Member>
     <Prefix />
@@ -18272,6 +18316,17 @@
     <DocID>20034345</DocID>
   </Member>
   <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Steube</Last>
+    <First>Greg</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>FL17</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/4/2026</FilingDate>
+    <DocID>20035057</DocID>
+  </Member>
+  <Member>
     <Prefix />
     <Last>Stevenson</Last>
     <First>Cherlynn</First>
@@ -20580,6 +20635,17 @@
     <Year>2026</Year>
     <FilingDate>9/9/2026</FilingDate>
     <DocID>10082802</DocID>
+  </Member>
+  <Member>
+    <Prefix />
+    <Last>Womack</Last>
+    <First>Lakesha</First>
+    <Suffix />
+    <FilingType>C</FilingType>
+    <StateDst>NC14</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/6/2026</FilingDate>
+    <DocID>10084297</DocID>
   </Member>
   <Member>
     <Prefix />
