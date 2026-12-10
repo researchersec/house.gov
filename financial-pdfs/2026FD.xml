@@ -573,6 +573,17 @@
     <DocID>9116303</DocID>
   </Member>
   <Member>
+    <Prefix />
+    <Last>Arnold</Last>
+    <First>Robert</First>
+    <Suffix />
+    <FilingType>D</FilingType>
+    <StateDst>TN04</StateDst>
+    <Year>2026</Year>
+    <FilingDate>11/17/2026</FilingDate>
+    <DocID>9116419</DocID>
+  </Member>
+  <Member>
     <Prefix>Hon.</Prefix>
     <Last>Arrington</Last>
     <First>Jodey</First>
@@ -3662,6 +3673,17 @@
     <Year>2026</Year>
     <FilingDate>11/18/2026</FilingDate>
     <DocID>20036849</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Cohen</Last>
+    <First>Steve</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>TN09</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/8/2026</FilingDate>
+    <DocID>20037975</DocID>
   </Member>
   <Member>
     <Prefix />
@@ -8493,6 +8515,50 @@
     <DocID>9116391</DocID>
   </Member>
   <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Harshbarger</Last>
+    <First>Diana</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>TN01</StateDst>
+    <Year>2026</Year>
+    <FilingDate>11/23/2026</FilingDate>
+    <DocID>9116427</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Harshbarger</Last>
+    <First>Diana</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>TN01</StateDst>
+    <Year>2026</Year>
+    <FilingDate>11/23/2026</FilingDate>
+    <DocID>9116428</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Harshbarger</Last>
+    <First>Diana</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>TN01</StateDst>
+    <Year>2026</Year>
+    <FilingDate>11/23/2026</FilingDate>
+    <DocID>9116429</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Harshbarger</Last>
+    <First>Diana</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>TN01</StateDst>
+    <Year>2026</Year>
+    <FilingDate>11/23/2026</FilingDate>
+    <DocID>9116430</DocID>
+  </Member>
+  <Member>
     <Prefix />
     <Last>Harvey</Last>
     <First>Cooke Costa</First>
@@ -11855,6 +11921,17 @@
     <FilingType>P</FilingType>
     <StateDst>CA16</StateDst>
     <Year>2026</Year>
+    <FilingDate>11/30/2026</FilingDate>
+    <DocID>9116426</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Liccardo</Last>
+    <First>Sam T.</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>CA16</StateDst>
+    <Year>2026</Year>
     <FilingDate>12/3/2026</FilingDate>
     <DocID>20037958</DocID>
   </Member>
@@ -13166,6 +13243,17 @@
     <Year>2026</Year>
     <FilingDate>11/6/2026</FilingDate>
     <DocID>20035775</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>McGuire</Last>
+    <First>John J Mr</First>
+    <Suffix>III</Suffix>
+    <FilingType>P</FilingType>
+    <StateDst>VA05</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/8/2026</FilingDate>
+    <DocID>20037974</DocID>
   </Member>
   <Member>
     <Prefix />
@@ -16721,6 +16809,39 @@
     <DocID>9116342</DocID>
   </Member>
   <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Rogers</Last>
+    <First>Harold Dallas</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>KY05</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/3/2026</FilingDate>
+    <DocID>9116421</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Rogers</Last>
+    <First>Harold Dallas</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>KY05</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/3/2026</FilingDate>
+    <DocID>9116422</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Rogers</Last>
+    <First>Harold Dallas</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>KY05</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/3/2026</FilingDate>
+    <DocID>9116423</DocID>
+  </Member>
+  <Member>
     <Prefix />
     <Last>Rojas</Last>
     <First>Eddy</First>
@@ -17192,6 +17313,17 @@
     <Year>2026</Year>
     <FilingDate>11/5/2026</FilingDate>
     <DocID>20035778</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Salazar</Last>
+    <First>Maria Elvira</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>FL27</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/8/2026</FilingDate>
+    <DocID>20037940</DocID>
   </Member>
   <Member>
     <Prefix />
@@ -20415,6 +20547,17 @@
     <Year>2026</Year>
     <FilingDate>10/2/2026</FilingDate>
     <DocID>9116361</DocID>
+  </Member>
+  <Member>
+    <Prefix />
+    <Last>Wied</Last>
+    <First>Tony</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>WI08</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/4/2026</FilingDate>
+    <DocID>9116425</DocID>
   </Member>
   <Member>
     <Prefix />
