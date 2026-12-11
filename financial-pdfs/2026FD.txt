@@ -222,6 +222,7 @@ Hon.	Bresnahan	Rob		P	PA08	2026	8/12/2026	20035216
 	Brough	Bill		C	CA47	2026	5/4/2026	10076681
 	Brown	Te		C	FL14	2026	10/5/2026	10083022
 	Brown	Theodis	Sr.	D	MO03	2026	5/13/2026	9115828
+Mr.	Broxton	Ferris Lee		C	ND00	2026	12/10/2026	10084321
 	Brungardt	Kenneth Francis	Jr.	C	ID01	2026	4/21/2026	10075971
 	Bryan	Dewey Gordon		C	TN08	2026	5/7/2026	10076175
 	Bucciarelli	John Anthony	III	W		2026		9116183
@@ -387,6 +388,7 @@ Mr.	Cresitello	Donald		C	NJ11	2026	5/3/2026	10076537
 	Crosswell	Ryan		C	PA07	2026	5/13/2026	10077690
 	Cullen	Jason		C	NJ03	2026	5/2/2026	10075881
 	Cunningham	Greg		C	NM02	2026	5/15/2026	10077369
+	Cunningham	Logan		C	SC01	2026	12/9/2026	10084314
 	Cuteri	Clayton Alexander		D	SC01	2026	10/14/2026	40005040
 	Cywinski	Timothy Stephen		C	VA01	2026	5/14/2026	10076645
 	Dafis	Dean		C	NJ11	2026	6/14/2026	10077958
@@ -603,6 +605,7 @@ Hon.	Fong	Vince		P	CA20	2026	10/5/2026	20035539
 Dr.	Fortier	Julie		C	IL12	2026	9/24/2026	10082888
 	Fortune	Ruth R.		C	CT01	2026	7/10/2026	10076037
 	Fortune	Ruth R.		X	CT01	2026	4/29/2026	30027084
+Mrs.	Foster	Ashley Carolyn		D	TX23	2026	12/9/2026	40005053
 	Foxworth	Alexandria		W	NY05	2026	4/14/2026	8058
 Hon.	Foxx	Virginia		P	NC05	2026	1/5/2026	20033734
 Hon.	Foxx	Virginia		P	NC05	2026	2/6/2026	20033947
@@ -1848,6 +1851,7 @@ Hon.	Wasserman Schultz	Debbie		P	FL25	2026	7/14/2026	20034999
 Hon.	Webster	Daniel		P	FL11	2026	6/1/2026	20034562
 Mr.	Wechtaluk	Ethan Parrott		C	MD06	2026	6/30/2026	10081169
 	Weeks	Carter Jordan		D	AZ06	2026	2/18/2026	40004902
+	Wein	Mikel		C	KY05	2026	12/9/2026	10084320
 	Wein	Mikel		D	KY05	2026	9/10/2026	9116348
 	Welch	Danielle		C	NY03	2026	5/22/2026	10074519
 Mr.	Welford	Kofinsia Clyde Anthony		C	MI02	2026	7/17/2026	10078578
