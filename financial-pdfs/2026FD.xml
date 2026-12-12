@@ -672,6 +672,17 @@
     <DocID>20034622</DocID>
   </Member>
   <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Auchincloss</Last>
+    <First>Jake</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>MA04</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/10/2026</FilingDate>
+    <DocID>20036867</DocID>
+  </Member>
+  <Member>
     <Prefix>Ms.</Prefix>
     <Last>Auringer</Last>
     <First>Jackie Mary</First>
@@ -2815,6 +2826,28 @@
     <Year>2026</Year>
     <FilingDate>4/29/2026</FilingDate>
     <DocID>30027072</DocID>
+  </Member>
+  <Member>
+    <Prefix />
+    <Last>Campbell</Last>
+    <First>Walter L Dr</First>
+    <Suffix>IV</Suffix>
+    <FilingType>D</FilingType>
+    <StateDst>FL18</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/10/2026</FilingDate>
+    <DocID>40005055</DocID>
+  </Member>
+  <Member>
+    <Prefix />
+    <Last>Campbell</Last>
+    <First>Walter L Dr</First>
+    <Suffix>IV</Suffix>
+    <FilingType>W</FilingType>
+    <StateDst>FL18</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/10/2026</FilingDate>
+    <DocID>8163</DocID>
   </Member>
   <Member>
     <Prefix />
@@ -11067,6 +11100,17 @@
     <DocID>9116399</DocID>
   </Member>
   <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Khanna</Last>
+    <First>Rohit</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>CA17</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/10/2026</FilingDate>
+    <DocID>9116437</DocID>
+  </Member>
+  <Member>
     <Prefix>Mr.</Prefix>
     <Last>Kidd</Last>
     <First>Robert G</First>
@@ -19205,6 +19249,17 @@
     <Year>2026</Year>
     <FilingDate>11/29/2026</FilingDate>
     <DocID>20037919</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Taylor</Last>
+    <First>David J.</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>OH02</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/10/2026</FilingDate>
+    <DocID>20038015</DocID>
   </Member>
   <Member>
     <Prefix />
