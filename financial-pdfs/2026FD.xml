@@ -1468,6 +1468,17 @@
     <Last>Beltran</Last>
     <First>Mike</First>
     <Suffix />
+    <FilingType>A</FilingType>
+    <StateDst>FL14</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/14/2026</FilingDate>
+    <DocID>10084332</DocID>
+  </Member>
+  <Member>
+    <Prefix />
+    <Last>Beltran</Last>
+    <First>Mike</First>
+    <Suffix />
     <FilingType>C</FilingType>
     <StateDst>FL14</StateDst>
     <Year>2026</Year>
@@ -1891,6 +1902,17 @@
     <Year>2026</Year>
     <FilingDate />
     <DocID>9115824</DocID>
+  </Member>
+  <Member>
+    <Prefix />
+    <Last>Bird</Last>
+    <First>Shannon Kathleen</First>
+    <Suffix />
+    <FilingType>W</FilingType>
+    <StateDst>CO08</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/14/2026</FilingDate>
+    <DocID>8164</DocID>
   </Member>
   <Member>
     <Prefix />
@@ -4971,6 +4993,17 @@
     <Year>2026</Year>
     <FilingDate>11/27/2026</FilingDate>
     <DocID>20036857</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>DelBene</Last>
+    <First>Suzan K.</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>WA01</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/14/2026</FilingDate>
+    <DocID>20037982</DocID>
   </Member>
   <Member>
     <Prefix />
@@ -9899,6 +9932,17 @@
     <Year>2026</Year>
     <FilingDate>11/13/2026</FilingDate>
     <DocID>20035757</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Jackson</Last>
+    <First>Jonathan</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>IL01</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/14/2026</FilingDate>
+    <DocID>20037936</DocID>
   </Member>
   <Member>
     <Prefix>Mr.</Prefix>
@@ -15809,6 +15853,17 @@
   </Member>
   <Member>
     <Prefix />
+    <Last>Petersen</Last>
+    <First>Jeremy James</First>
+    <Suffix />
+    <FilingType>D</FilingType>
+    <StateDst>CO04</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/14/2026</FilingDate>
+    <DocID>40005056</DocID>
+  </Member>
+  <Member>
+    <Prefix />
     <Last>Petersen-Soal</Last>
     <First>Stephanie Joan</First>
     <Suffix />
@@ -21031,6 +21086,17 @@
     <Year>2026</Year>
     <FilingDate>10/20/2026</FilingDate>
     <DocID>20035691</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Yakym</Last>
+    <First>Rudy C.</First>
+    <Suffix>III</Suffix>
+    <FilingType>P</FilingType>
+    <StateDst>IN02</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/14/2026</FilingDate>
+    <DocID>20038041</DocID>
   </Member>
   <Member>
     <Prefix />
