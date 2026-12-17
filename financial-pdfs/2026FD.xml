@@ -3444,6 +3444,17 @@
     <DocID>20035788</DocID>
   </Member>
   <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Cisneros</Last>
+    <First>Gilbert</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>CA31</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/15/2026</FilingDate>
+    <DocID>20038026</DocID>
+  </Member>
+  <Member>
     <Prefix />
     <Last>Clark</Last>
     <First>Frederic</First>
@@ -7666,6 +7677,17 @@
     <Year>2026</Year>
     <FilingDate>11/5/2026</FilingDate>
     <DocID>20035770</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Gottheimer</Last>
+    <First>Josh</First>
+    <Suffix />
+    <FilingType>P</FilingType>
+    <StateDst>NJ05</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/15/2026</FilingDate>
+    <DocID>20037978</DocID>
   </Member>
   <Member>
     <Prefix />
@@ -18240,6 +18262,17 @@
   </Member>
   <Member>
     <Prefix />
+    <Last>Singleton</Last>
+    <First>John Lawrence</First>
+    <Suffix />
+    <FilingType>D</FilingType>
+    <StateDst>NC13</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/15/2026</FilingDate>
+    <DocID>40005057</DocID>
+  </Member>
+  <Member>
+    <Prefix />
     <Last>Skoly</Last>
     <First>Stephen T.</First>
     <Suffix />
@@ -19623,6 +19656,17 @@
     <Year>2026</Year>
     <FilingDate>7/19/2026</FilingDate>
     <DocID>20035042</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Timmons</Last>
+    <First>William R.</First>
+    <Suffix>IV</Suffix>
+    <FilingType>P</FilingType>
+    <StateDst>SC04</StateDst>
+    <Year>2026</Year>
+    <FilingDate>12/15/2026</FilingDate>
+    <DocID>20038054</DocID>
   </Member>
   <Member>
     <Prefix />
